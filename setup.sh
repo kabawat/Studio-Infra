@@ -214,7 +214,7 @@ service_pki_spec() {
       CERT_NAME="server"
       CERT_CN="utility"
       CERT_EKU="serverAuth, clientAuth"
-      CERT_SAN="URI:spiffe://studio/service/utility,DNS:utility,DNS:studio-utility,DNS:localhost,DNS:host.docker.internal,IP:127.0.0.1"
+      CERT_SAN="URI:spiffe://studio/service/utility,DNS:utility,DNS:utility,DNS:localhost,DNS:host.docker.internal,IP:127.0.0.1"
       ;;
     Config)
       CERT_NAME="server"

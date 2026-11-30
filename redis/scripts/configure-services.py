@@ -12,7 +12,7 @@ SERVICE_DIRECTORIES = {
     "auth": "studio-auth",
     "core": "studio-core",
     "payment": "studio-payment",
-    "utility": "studio-utility",
+    "utility": "utility",
     "config": "studio-config",
 }
 REMOVED_KEYS = {"REDIS_KEY_PREFIX", "REDIS_MAX_RETRIES"}

@@ -15,7 +15,7 @@ SERVICE_DIRECTORIES = {
     "auth": "studio-auth",
     "core": "studio-core",
     "payment": "studio-payment",
-    "utility": "studio-utility",
+    "utility": "utility",
     "config": "studio-config",
 }
 
@@ -23,7 +23,7 @@ SCOPE_PATHS = {
     "auth": "studio-auth/src/db/redis.scope.js",
     "core": "studio-core/src/infrastructure/cache/redis/scope.js",
     "payment": "studio-payment/src/config/redis.scope.js",
-    "utility": "studio-utility/src/infrastructure/queue/scope.js",
+    "utility": "utility/src/infrastructure/queue/scope.js",
     "config": "studio-config/src/infrastructure/cache/redis/scope.js",
 }
 

@@ -16,7 +16,7 @@ services = {
     "auth": "studio-auth",
     "core": "studio-core",
     "payment": "studio-payment",
-    "utility": "studio-utility",
+    "utility": "utility",
     "config": "studio-config",
 }
 

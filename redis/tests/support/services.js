@@ -12,7 +12,7 @@ const SERVICE_NAMES = ['core', 'auth', 'utility', 'payment', 'config'];
 const SERVICE_DIRECTORIES = {
     core: 'studio-core',
     auth: 'studio-auth',
-    utility: 'studio-utility',
+    utility: 'utility',
     payment: 'studio-payment',
     config: 'studio-config',
 };
